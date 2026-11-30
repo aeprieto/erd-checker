@@ -10,7 +10,7 @@ title: LAB12 - Corrección de prueba parcial de Diseño ER (respaldo)
 
 ## Objetivos
 
-1.- Corregir con el comprobador, bloque a bloque, el diagrama Entidad/Relación que hiciste en la prueba parcial: el **Enunciado ER 17 VuelaBarato**.
+1.- Corregir con el comprobador, bloque a bloque, el diagrama Entidad/Relación que hiciste en la prueba parcial: el **Enunciado ER VuelaBarato**.
 
 2.- Calificar tu propia prueba aplicando los criterios de evaluación del diseño E/R.
 
@@ -19,7 +19,7 @@ title: LAB12 - Corrección de prueba parcial de Diseño ER (respaldo)
 
 ### Antes de empezar
 
-### Corrección del Enunciado ER 17 VuelaBarato
+### Corrección del Enunciado ER VuelaBarato
 
 ---
 ## Antes de empezar
@@ -54,7 +54,7 @@ El siguiente bloque se construye sobre la solución correcta de los anteriores, 
 > **Sé honesto contigo**: lo importante no es que la nota que te pongas sea alta, sino que el razonamiento de cada error sea correcto. Es la mejor forma de saber qué tienes que repasar antes de la prueba.
 
 ---
-## Corrección del Enunciado ER 17 VuelaBarato
+## Corrección del Enunciado ER VuelaBarato
 
 ---
 ### Ejercicio 01 - Bloque A: Ubicación (2 puntos)
@@ -156,7 +156,7 @@ Pasa a BigER tu respuesta del bloque E tal y como la hiciste en la prueba, añá
 ---
 ### Fin
 
-¡Enhorabuena! Has corregido tu diagrama del Enunciado ER 17 VuelaBarato bloque a bloque.
+¡Enhorabuena! Has corregido tu diagrama del Enunciado ER VuelaBarato bloque a bloque.
 
 > **📝 Si has hecho la prueba parcial**, ve ahora a la tarea [**Autoevaluación de la prueba parcial 2**](https://campusvirtual.unex.es/zonauex/avuex/mod/assign/view.php?id=1773021) del Campus Virtual y sube un archivo de texto en el que razones, bloque por bloque, la calificación que te has puesto: los errores de cada bloque, con su código y lo que resta, y la calificación resultante.
 
