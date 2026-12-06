@@ -1,5 +1,5 @@
 ---
-title: er00a - ER 00A Estudio Videojuegos (respaldo)
+title: ER 00A - Estudio Videojuegos (respaldo)
 ---
 
 # ER00A - Estudio Videojuegos
